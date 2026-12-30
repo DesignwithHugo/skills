@@ -1,0 +1,12 @@
+{
+  "name": "designwithhugo-skills",
+  "owner": { "name": "DesignwithHugo" },
+  "metadata": { "description": "Claude skills by DesignwithHugo" },
+  "plugins": [
+    {
+      "name": "prompt-refiner",
+      "source": "./plugins/prompt-refiner",
+      "description": "Turns a rough idea into a ready-to-use prompt, with a critique and at most 3 questions per round."
+    }
+  ]
+}
