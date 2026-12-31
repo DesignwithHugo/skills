@@ -1,4 +1,4 @@
-# Meta skills by DesignwithHugo
+# Toolbelt: skills by DesignwithHugo
 
 A general purpose bundle of nine skills for working with AI: choose, find, improve and run skills, prompts and work of any kind.
 
@@ -23,14 +23,14 @@ model-picker lists Claude's model names and prices with the date they were check
 
 1. Customize > Plugins > Add > Add marketplace
 2. Paste `DesignwithHugo/skills`
-3. Install **meta-skills** for all nine, or only the ones you want. Don't install both, or you will see each skill twice.
+3. Install **toolbelt** for all nine, or only the ones you want. Don't install both, or you will see each skill twice.
 4. Turn on "Sync automatically" to receive updates, or use "Check for updates" whenever you want
 
 ## Install in Claude Code
 
 ```
 /plugin marketplace add DesignwithHugo/skills
-/plugin install meta-skills@designwithhugo-skills
+/plugin install toolbelt@designwithhugo-skills
 ```
 
 For a single skill, use its name instead: `/plugin install prompt-refiner@designwithhugo-skills`
@@ -57,7 +57,7 @@ Un paquete de nueve habilidades de uso general para trabajar con IA: elegir, bus
 
 1. Customize > Plugins > Add > Add marketplace
 2. Pega `DesignwithHugo/skills`
-3. Instala **meta-skills** para tener las nueve, o solo las que quieras. No instales las dos cosas, o verás cada habilidad repetida.
+3. Instala **toolbelt** para tener las nueve, o solo las que quieras. No instales las dos cosas, o verás cada habilidad repetida.
 4. Activa "Sync automatically" para recibir las actualizaciones
 
 ## Credits

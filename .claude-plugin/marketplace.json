@@ -4,7 +4,7 @@
   "metadata": { "description": "Claude skills by DesignwithHugo" },
   "plugins": [
     {
-      "name": "meta-skills",
+      "name": "toolbelt",
       "source": "./",
       "description": "All nine skills in one install: choose, find, improve and run skills, prompts and work. General purpose and self-contained.",
       "strict": false,
