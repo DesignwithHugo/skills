@@ -56,3 +56,7 @@ Habilidades para elegir, buscar, mejorar y coordinar otras habilidades y el trab
 2. Pega `DesignwithHugo/skills`
 3. Instala las habilidades que quieras
 4. Activa "Sync automatically" para recibir las actualizaciones
+
+## License
+
+[MIT](LICENSE)
