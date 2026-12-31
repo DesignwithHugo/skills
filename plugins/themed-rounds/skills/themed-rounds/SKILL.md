@@ -5,7 +5,7 @@ description: "Run N rounds of improvement on a whole piece of work, one work-wid
 
 # Themed rounds
 
-For any large piece of work: a storyboard, a course, a deck, a document set. It pairs well with `orchestrate` for running workers and `model-picker` for choosing their models; it also works without them.
+For any large piece of work: a storyboard, a course, a deck, a document set. It pairs well with `orchestrate` for running workers and `model-picker` for choosing their models, and needs neither.
 
 ## The request it answers
 
@@ -47,3 +47,11 @@ When the user pauses, close the current round, publish, and write the next step 
 ## Finishing
 
 After the last round: full lint, full visual check, build the final deliverable, publish, and report what changed in aggregate and any open concerns. Do not recap round by round.
+
+## Adapt it
+
+Works on its own. Without parallel workers, go through the units one by one inside each round; the contract stays the same. Change these to suit you:
+
+- The number of rounds. Five to ten well-chosen themes suit a small piece.
+- The theme families. For a course: goals, examples, practice, assessment, load, language. For a report: argument, evidence, structure, charts, wording. For an app: flows, states, copy, speed, accessibility.
+- How often to publish and how often a fresh reviewer audits.

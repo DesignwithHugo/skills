@@ -65,7 +65,7 @@ Decide between rivals from their descriptions and open only the winner. Once a r
 Defaults for the skills that compete most. They apply only while those skills are installed. Fill in the first line with the skills you wrote or saved yourself, and add a line whenever two skills keep colliding.
 
 - Your own skills: list them here.
-- From this catalog (DesignwithHugo/skills), by what the user needs:
+- From this bundle, by what the user needs:
   - Writing or improving a prompt or system prompt: prompt-refiner.
   - Finding, vetting or installing a skill from outside: skill-scout.
   - Improving a skill that is already installed, with measured results: skill-evolve.
@@ -123,7 +123,15 @@ Add one closing line only when an outside source shaped the work, a skill is bei
 Frame: a written critique, for a student, graphic design, ready to send. Lead skills: a graphic design skill for the critique, the teacher's personal voice skill for the message. No gap. One line up front that names both and says what each is doing.
 
 **A podcast episode needs noise cleanup and show notes, every week.**
-Frame: a cleaned audio file plus notes, for listeners, audio production and writing, published. Adobe's connected speech-enhancement tool does the cleanup and a content-drafting skill writes the notes. A connected tool covers the core, so there is no gap and no search.
+Frame: a cleaned audio file plus notes, for listeners, audio production and writing, published. A connected audio tool does the cleanup and a content-drafting skill writes the notes. A connected tool covers the core, so there is no gap and no search.
 
 **A new 16-week course needs a syllabus with weekly activities and rubrics.**
 Frame: a syllabus document, for students and the department, curriculum design, ready for approval. The session's document rules pick the format skill. No installed skill or tool covers curriculum design and the task recurs every term, so there is a gap. Hand off to skill-scout and start the outline in the meantime.
+
+## Adapt it
+
+Works with any set of skills, including none: with nothing that fits, it frames the task, does the work and checks it. Change these to suit you:
+
+- The overlap map: add your own skills and the pairs that collide in your catalog.
+- The limits: six candidates on the shortlist, two or three skills per task.
+- The roles table: add a role if your work has one, such as compliance or translation.

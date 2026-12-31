@@ -80,3 +80,11 @@ When outcomes can be checked automatically, run everything at low effort and re-
 ## When the user wants certainty
 
 Suggest a small test on their own work: a sample of real tasks with an outcome check each, run on two or three model and effort combinations in separate sessions, then compare score against spend. In Claude Code, a quick version is one backlog task on two models with /model, compared through /usage.
+
+## Adapt it
+
+Works on its own. The method (start in the middle, raise effort before moving up a model, price the whole task and not the token) holds for any vendor. The model names and prices here are Claude's. Change these to suit you:
+
+- The task table: replace the examples with the kinds of work you do, and the models with the ones you can use.
+- The prices and the date they were checked, whenever a new model ships.
+- The default, if you care more about cost or about quality than this skill assumes.

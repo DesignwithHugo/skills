@@ -22,7 +22,7 @@ The grader is the whole game. A loop with a weak or gameable grader produces a s
 Target 15 to 30 cases, each a pair: `task_input` plus `expected_behavior` written as a rubric, never an exact output.
 
 Sources, best first:
-1. **Real use.** Past chats where the skill ran (conversation_search with the skill's topic words), notes and tasks that mention it, session logs if available. Score each past run; good ones become examples, bad ones become the failure cases reflection learns most from.
+1. **Real use.** Past chats where the skill ran (search them for the skill's topic words), notes and tasks that mention it, session logs if available. Score each past run; good ones become examples, bad ones become the failure cases reflection learns most from.
 2. **Golden cases** the user writes or confirms for critical behavior (their hard rules, such as never delete, confirm before sending, style and language rules).
 3. **Synthetic.** Generate the rest from the skill text, covering edge cases and near misses where the skill should NOT trigger or should refuse a step.
 4. **Planted checks** where possible: seed a known broken link for a link-checking skill or a known wrong name for a renaming skill, and check it is caught.
@@ -97,10 +97,6 @@ For a routine that evolves skills on a cadence. The user only reviews the result
 - **Unattended limits:** everything in steps 5 to 7 still holds and nothing is applied. No sends, no new connectors, writes only to scratch copies. If the evals folder can't be written, stage the files somewhere durable and say where.
 - **Report:** one short post with the skill, holdout before and after, the decision, cost and the queue's next pick.
 
-## Optional: run the original tool
-
-For skills that live in the Hermes agent repo itself, NousResearch/hermes-agent-self-evolution runs this loop directly. It calls paid APIs and opens a PR for review. Run it only with the user's explicit OK, check its README for the current command and cost, and read its PR with the same gates as step 5.
-
 ## Failure modes to watch
 
 - **Reward hacking:** score rises while real outputs get worse. Spot-check two winning outputs by eye every run.
@@ -109,3 +105,11 @@ For skills that live in the Hermes agent repo itself, NousResearch/hermes-agent-
 - **Judge drift:** never edit the rubric mid-run. If the rubric was wrong, stop, fix it, and restart from baseline.
 
 Source of the method: NousResearch/hermes-agent-self-evolution (README and PLAN.md, read 7 Dec 2026) and gepa-ai/gepa.
+
+## Adapt it
+
+Works on its own, on any skill written as a text file. Without subagents, run each case in a separate fresh chat and paste the outputs into another fresh chat for grading, so the grader still does not know which version it is reading. Change these to suit you:
+
+- The size of the eval set and the iteration budget. For a cheap first run: 8 cases, 1 sample each, 2 iterations, and treat the result as a hint.
+- The acceptance bar (10% gain) and the size limit (15 KB).
+- The hard rules in the gates: list your own.

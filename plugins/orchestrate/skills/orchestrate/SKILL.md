@@ -54,7 +54,7 @@ Output: write full results to <absolute path>; return STATUS plus a summary unde
 Model: <named model>
 ```
 
-Name the model on every dispatch. An omitted model silently inherits the most expensive one. Use the cheapest model that handles the role, with a mid-tier floor for reviewers.
+Name the model on every dispatch when the tool lets you choose one. An omitted model silently inherits the most expensive one. Use the cheapest model that handles the role, with a mid-tier floor for reviewers.
 
 ## 5. Hand off through files
 
@@ -128,3 +128,11 @@ Re-read the ledger, confirm every unit has evidence of passing, run the full che
 - [ ] Deterministic checks first, fresh reviewer second, findings confirmed?
 - [ ] Loop caps set?
 - [ ] Done backed by evidence?
+
+## Adapt it
+
+Works on its own. Without subagents, use the same plan in one thread: do the units one at a time, keep the ledger, and do the final review as a separate pass, or in a fresh chat that gets only the result and the criteria. Say it was a self-review if no separate reviewer ran. Change these to suit you:
+
+- The agent counts and tool-call budgets in the sizing table.
+- What counts as high stakes for the reviewer rule.
+- The actions that always stop for the user.
