@@ -7,6 +7,46 @@
       "name": "prompt-refiner",
       "source": "./plugins/prompt-refiner",
       "description": "Turns a rough idea into a ready-to-use prompt, with a critique and at most 3 questions per round."
+    },
+    {
+      "name": "skill-compass",
+      "source": "./plugins/skill-compass",
+      "description": "Picks the two or three installed skills that fit a task, orders them, and checks the result."
+    },
+    {
+      "name": "skill-scout",
+      "source": "./plugins/skill-scout",
+      "description": "Finds and vets outside skills before you install them, and proposes only the safe ones."
+    },
+    {
+      "name": "skill-evolve",
+      "source": "./plugins/skill-evolve",
+      "description": "Improves one skill by measuring it: test cases, a fixed grader, gates, a holdout and your approval."
+    },
+    {
+      "name": "model-picker",
+      "source": "./plugins/model-picker",
+      "description": "Recommends which Claude model and effort level fits a task, and how to spend less."
+    },
+    {
+      "name": "orchestrate",
+      "source": "./plugins/orchestrate",
+      "description": "Decides when to use subagents, how many, how to brief them and how to verify their work."
+    },
+    {
+      "name": "loop-until-done",
+      "source": "./plugins/loop-until-done",
+      "description": "Runs a task unattended in fix and verify passes until written criteria pass, judged by a separate evaluator."
+    },
+    {
+      "name": "themed-rounds",
+      "source": "./plugins/themed-rounds",
+      "description": "Runs N rounds of improvement on a whole piece of work, one theme per round."
+    },
+    {
+      "name": "studio-cycle",
+      "source": "./plugins/studio-cycle",
+      "description": "Runs any product, brand or document as a small design studio: brief, at most 3 changes, checks, independent review."
     }
   ]
 }

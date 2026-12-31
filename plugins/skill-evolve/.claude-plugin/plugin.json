@@ -1,0 +1,5 @@
+{
+  "name": "skill-evolve",
+  "description": "Improves one skill by measuring it: test cases, a fixed grader, gates, a holdout and your approval.",
+  "author": { "name": "DesignwithHugo" }
+}

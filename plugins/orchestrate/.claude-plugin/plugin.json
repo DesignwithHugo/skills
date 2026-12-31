@@ -1,0 +1,5 @@
+{
+  "name": "orchestrate",
+  "description": "Decides when to use subagents, how many, how to brief them and how to verify their work.",
+  "author": { "name": "DesignwithHugo" }
+}

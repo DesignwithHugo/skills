@@ -1,0 +1,5 @@
+{
+  "name": "skill-compass",
+  "description": "Picks the two or three installed skills that fit a task, orders them, and checks the result.",
+  "author": { "name": "DesignwithHugo" }
+}

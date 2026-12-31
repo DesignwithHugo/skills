@@ -1,0 +1,5 @@
+{
+  "name": "model-picker",
+  "description": "Recommends which Claude model and effort level fits a task, and how to spend less.",
+  "author": { "name": "DesignwithHugo" }
+}

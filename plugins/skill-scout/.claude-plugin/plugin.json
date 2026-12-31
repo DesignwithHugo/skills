@@ -1,0 +1,5 @@
+{
+  "name": "skill-scout",
+  "description": "Finds and vets outside skills before you install them, and proposes only the safe ones.",
+  "author": { "name": "DesignwithHugo" }
+}
