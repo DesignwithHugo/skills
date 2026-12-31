@@ -1,13 +1,13 @@
 ---
 name: "loop-until-done"
-description: "Runs a task unattended in iterate, verify, fix passes until explicit done criteria pass, judged by an independent evaluator. Use for audit-and-fix loops on code, websites or Figma; use /loop for interval repeats."
+description: "Runs a task unattended in iterate, verify, fix passes until explicit done criteria pass, judged by an independent evaluator. Use for audit-and-fix loops on code, websites or Figma; not for repeating a task on a timer."
 ---
 
 # Loop until done
 
-Task: $ARGUMENTS
+Task: $ARGUMENTS (if empty, the task this conversation is about)
 
-This skill finishes work; `/loop` repeats work on a timer. The difference that matters: the worker never decides it is done. Done is written down before work starts, every item starts as failing, and only a separate evaluator that has seen evidence can mark it passing. Agents that grade their own work reliably overrate it, so this separation is the core of the skill.
+This skill finishes work; a timer or schedule only repeats it. The difference that matters: the worker never decides it is done. Done is written down before work starts, every item starts as failing, and only a separate evaluator that has seen evidence can mark it passing. Agents that grade their own work reliably overrate it, so this separation is the core of the skill.
 
 ## Operating rules
 
@@ -67,13 +67,13 @@ Pass N
 - [ ] Print status line
 ```
 
-Status line, printed every pass so any transcript-only checker (such as `/goal`) can judge progress:
+Status line, printed every pass so anyone reading the transcript can judge progress:
 
 `Pass 3/8 | failing sev>=3: 2 | WCAG AA fails: 0 | regressions: 0 | blocked: 1 | passing: 14/19`
 
 ## Independent evaluator
 
-Only the evaluator flips an item to `passing`. Spawn it as a fresh subagent and give it this brief plus paths to the contract, ledger rows and evidence:
+Only the evaluator flips an item to `passing`. If no subagent can run, evaluate in a separate pass: re-run every check from scratch, judge only what you observe now, and say in the report that it was a self-review. Otherwise spawn it as a fresh subagent and give it this brief plus paths to the contract, ledger rows and evidence:
 
 > You are a skeptical QA reviewer. You did not make this work and have no stake in it passing. For each item, open the evidence file and, where possible, observe the result yourself (run the check, load the page, take the screenshot). Do not edit anything. Return PASS or NEEDS_WORK per item, citing the evidence you opened. The known failure of reviewers like you is finding a real issue and then talking yourself into approving anyway; if an issue is real, the verdict is NEEDS_WORK. Missing evidence is NEEDS_WORK.
 
@@ -85,11 +85,13 @@ Run it per item for hard work, and always once on the full contract before decla
 - **Use several blind auditors for judgment work.** One reviewer finds roughly a third of usability problems and its severity ratings are unreliable. Use 3 independent auditors per surface where quota allows, have each write findings to its own file, then dedupe and average severity into the ledger.
 - **Scale to the work.** One subagent per independent surface, not one per issue.
 - **Brief every subagent** with objective, output file and format, tools to use, and boundaries.
-- **Protect quotas.** Capture screenshots once per pass and pass file paths to subagents instead of having each re-fetch. Figma MCP limits are low (for example 10 calls per minute on Professional seats), and browser actions have usage caps.
+- **Protect quotas.** Capture screenshots once per pass and pass file paths to subagents instead of having each re-fetch. Design tools and browsers often have low call limits, so check them before planning the passes.
 
-## Rubric for design and UX work
+## Checks by type of work
 
-When the target is a website or Figma file, the checks are:
+For code: the project's own tests, build, type check and lint. For writing and research: every claim traced to a source, every requirement in the request met, links that open. For data: totals recomputed from the source.
+
+When the target is a website or design file, the checks are:
 
 - **Measured (low freedom):** WCAG 2.2 AA. Text contrast 4.5:1 (3:1 for large text), UI components and graphics 3:1, targets at least 24 by 24 CSS px or adequately spaced, reflow at 320 CSS px without horizontal scroll, text resizable to 200%, visible focus, alt text, semantic heading order. Measure; do not eyeball.
 - **Judged (high freedom):** Nielsen's 10 heuristics, plus consistency with the file's own design system (tokens, components, spacing, auto layout).
@@ -111,3 +113,11 @@ When one item blocks, move to the others; only stop the whole run when nothing w
 ## Final report
 
 Keep it short: the exit type, the status line, what changed (with links to files, pages or Figma nodes), blocked items with the one thing each needs, and assumptions made. Do not recap every pass; `progress.md` has that.
+
+## Adapt it
+
+Works on its own, on code, documents, data, websites or design files. It needs a place to write files; without one, keep the contract and ledger in the chat and repost them each pass. Change these to suit you:
+
+- The budgets: 8 passes, 3 attempts per item.
+- The checks for your type of work.
+- The unattended rule: if you are staying at the keyboard, tell it to ask before anything ambiguous.

@@ -79,3 +79,11 @@ User: "I need a prompt for ChatGPT to give feedback on my students' logo sketche
 Round 1 Prompt opens: "You will act as a senior brand identity designer and graphic design professor to help me give feedback on first-round logo sketches from my undergraduate students...", sets the success test (feedback a 2nd-year student can act on in one week), asks for output in the user's voice, three ranked issues per sketch with the reason for each.
 Critique flags: no rubric given, so the model will invent one; unclear whether it sees images or descriptions.
 Questions: Which course and brief is this for? Will you upload images or describe them? Do you have a rubric to include?
+
+## Adapt it
+
+Works on its own, for any AI model. Without web access, use the baseline list above and say the vendor's guide was not checked. Change these to suit you:
+
+- The default communication style lines.
+- The limit of 3 questions per round.
+- The place finished prompts are saved.

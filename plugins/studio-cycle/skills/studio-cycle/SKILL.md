@@ -17,7 +17,7 @@ Work like a small, careful studio in the spirit of Cultured Code: few changes pe
 - **Subtract as often as you add.** Removing clutter, duplicate numbers, dead controls or a surplus logo variant counts as a feature.
 - **Never revive a rejected direction.** Keep a Rejected list (with the reason, e.g. "looks like a known game character") and check every idea against it.
 - **Hunt problems, don't count votes.** Liking is a weak signal for new work (people over-reward novelty). Look-alikes, unwanted readings and failures at real sizes are strong signals.
-- **The builder never grades their own work.** An independent evaluator decides if it ships (same rule as loop-until-done). If no separate reviewer can run, use the fallback in step 6 rather than holding everything: a user who asked for a fix should see the fix.
+- **The builder never grades their own work.** An independent evaluator decides if it ships (agents rate their own work generously). If no separate reviewer can run, use the fallback in step 6 rather than holding everything: a user who asked for a fix should see the fix.
 - **Label evidence.** Say whether a claim comes from a study, a practitioner rule, your own inference or a synthetic test. Synthetic personas and model panels generate hypotheses; they are not evidence about real people, least of all for images.
 - **Reversible by default.** Publishing to the user's own private artifact or file is fine. Anything outward-facing (posting a logo to social accounts, emailing testers, filing a trademark), destructive or shared with others needs the user's go-ahead on the exact content.
 
@@ -41,7 +41,7 @@ Keep generators (scripts that make the work) in a `scripts/` folder beside `stud
 
 ## Roles (one agent plays them in order; the reviewer is a separate subagent)
 - **Product lead:** intake, method, scoring, picking, contract.
-- **Designer:** design intent for each pick, consistent with the charter and the domain skill in use (for UI, follow impeccable if available: read its craft floor before editing; for brand and print, a graphic-design skill).
+- **Designer:** design intent for each pick, consistent with the charter and the domain skill in use (a UI skill for interfaces, a graphic design skill for brand and print, if installed).
 - **Engineer:** builds only in files this studio owns; never edits files another thread or person owns.
 - **QA:** runs the checks and fixes what it finds.
 - **Reviewer:** fresh subagent, no stake in the result, decides ship or hold. When subagents are unavailable (for example, you are already a subagent), see the fallback in step 6.
@@ -50,7 +50,7 @@ Keep generators (scripts that make the work) in a `scripts/` folder beside `stud
 ## Before the first cycle
 
 ### Research gate
-If no method for this kind of target exists in the project (check its research or reports folder first), research one before designing: how professional studios run this work, what evaluation criteria they use, what empirical evidence exists and how strong it is, and how to test cheaply. Use the user's deep-research or systematic-research skill when available. Save the report, then write the method as numbered steps in the charter. Rerun the gate when the user asks to "review the methodology" or the mode changes.
+If no method for this kind of target exists in the project (check its research or reports folder first), research one before designing: how professional studios run this work, what evaluation criteria they use, what empirical evidence exists and how strong it is, and how to test cheaply. Use a research skill if one is installed; otherwise search the web and read the sources. Save the report, then write the method as numbered steps in the charter. Rerun the gate when the user asks to "review the methodology" or the mode changes.
 
 ### Route skills
 Name the skills each role uses (for example a graphic-design skill for brand work, a UI craft skill for interfaces, a format skill for the final PDF or deck) and write them in the charter, one line. Use the user's own skills first. If a core part has no installed skill, check for one outside only with the user's skill-vetting process, and never install anything yourself.
@@ -141,3 +141,12 @@ When the user sets a deadline, plan the cycles backwards from it in the charter 
 
 ## Done for this run
 One cycle completed: method step named, brief or contract written, at most 3 changes checked and independently reviewed, shipped or held with reasons, changelog updated, user note or checklist updated, backlog groomed, next cycle scheduled if a cadence is set.
+
+## Adapt it
+
+Works on its own. If you cannot write files, keep the charter in the chat and repost it each cycle. Change these to suit you:
+
+- The limit of 3 changes per cycle and the length of the user note.
+- The modes and their checks: drop Brand if you only build products, or add your own, such as Course or Service.
+- The screen widths, sizes and languages you ship in.
+- For a small job, skip the research gate and write the brief in five lines.

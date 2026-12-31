@@ -41,7 +41,7 @@ Give each role one lead skill at most.
 
 | Role | Job | Examples |
 |---|---|---|
-| Process | Settle what to build, or own the whole run | an interview or idea-validation skill, orchestrate, loop-until-done |
+| Process | Settle what to build, or own the whole run | an interview or idea-validation skill, prompt-refiner, orchestrate, loop-until-done, themed-rounds, studio-cycle |
 | Domain | Bring expertise in the subject | design, research, finance, law, data, teaching |
 | Voice | Set whose voice or brand the words carry | a personal voice skill, a brand voice skill |
 | Tool or format | Operate the tool or produce the file type | Figma, Canva, docx, pptx, xlsx, pdf |
@@ -65,6 +65,13 @@ Decide between rivals from their descriptions and open only the winner. Once a r
 Defaults for the skills that compete most. They apply only while those skills are installed. Fill in the first line with the skills you wrote or saved yourself, and add a line whenever two skills keep colliding.
 
 - Your own skills: list them here.
+- From this bundle, by what the user needs:
+  - Writing or improving a prompt or system prompt: prompt-refiner.
+  - Finding, vetting or installing a skill from outside: skill-scout.
+  - Improving a skill that is already installed, with measured results: skill-evolve.
+  - Choosing a model or effort level, or cutting cost: model-picker.
+  - Splitting work across agents and verifying it: orchestrate.
+  - Keeping work going has three skills, so pick one to own the run. Fix until written criteria pass, unattended: loop-until-done. A set number of rounds, each with one theme across the whole piece: themed-rounds. Small, finished releases over time, at most 3 changes each: studio-cycle.
 - Critique of screens and flows: a critique skill made for the tool the design lives in, then a general critique skill.
 - Interfaces built in code: a frontend or UI craft skill before a general design skill.
 - Accessibility: a WCAG skill before any general critique.
@@ -89,11 +96,12 @@ A missing connection to an app or its data is a connector gap, not a skill gap. 
 ## 5. Run
 
 - If the user wants an audit-and-fix on code, a website or a Figma file done unattended, hand the whole task to loop-until-done before starting. It writes its own done criteria and runs its own reviewers, so do not also load orchestrate.
+- If the user asks for a number of improvement rounds, hand the run to themed-rounds. If they want something improved release by release, or on a schedule, hand it to studio-cycle.
 - Otherwise order the skills: process, then domain and voice, then tool or format, then verification.
 - Say once, in one line, which skill is doing what.
 - Open each skill when its phase starts. Gather the content before opening a format skill, unless the session's rules say to create the file first.
 - Drop a skill that turns out not to fit once opened.
-- Use orchestrate when the work is big enough to split across agents or to run for a long time. Use model-picker when the user asks about models or cost, or before a long, expensive run.
+- Use orchestrate when the work is big enough to split across agents or to run for a long time. Use model-picker when the user asks about models or cost, or before a long, expensive run. If either is not installed, do that step yourself.
 
 ## 6. Verify
 
@@ -115,7 +123,15 @@ Add one closing line only when an outside source shaped the work, a skill is bei
 Frame: a written critique, for a student, graphic design, ready to send. Lead skills: a graphic design skill for the critique, the teacher's personal voice skill for the message. No gap. One line up front that names both and says what each is doing.
 
 **A podcast episode needs noise cleanup and show notes, every week.**
-Frame: a cleaned audio file plus notes, for listeners, audio production and writing, published. Adobe's connected speech-enhancement tool does the cleanup and a content-drafting skill writes the notes. A connected tool covers the core, so there is no gap and no search.
+Frame: a cleaned audio file plus notes, for listeners, audio production and writing, published. A connected audio tool does the cleanup and a content-drafting skill writes the notes. A connected tool covers the core, so there is no gap and no search.
 
 **A new 16-week course needs a syllabus with weekly activities and rubrics.**
 Frame: a syllabus document, for students and the department, curriculum design, ready for approval. The session's document rules pick the format skill. No installed skill or tool covers curriculum design and the task recurs every term, so there is a gap. Hand off to skill-scout and start the outline in the meantime.
+
+## Adapt it
+
+Works with any set of skills, including none: with nothing that fits, it frames the task, does the work and checks it. Change these to suit you:
+
+- The overlap map: add your own skills and the pairs that collide in your catalog.
+- The limits: six candidates on the shortlist, two or three skills per task.
+- The roles table: add a role if your work has one, such as compliance or translation.
