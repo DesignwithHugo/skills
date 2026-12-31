@@ -1,0 +1,5 @@
+{
+  "name": "loop-until-done",
+  "description": "Runs a task unattended in fix and verify passes until written criteria pass, judged by a separate evaluator.",
+  "author": { "name": "DesignwithHugo" }
+}

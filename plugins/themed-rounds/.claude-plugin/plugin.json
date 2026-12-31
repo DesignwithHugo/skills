@@ -1,0 +1,5 @@
+{
+  "name": "themed-rounds",
+  "description": "Runs N rounds of improvement on a whole piece of work, one theme per round.",
+  "author": { "name": "DesignwithHugo" }
+}
