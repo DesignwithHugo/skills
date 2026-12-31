@@ -17,7 +17,7 @@ Skills about choosing, finding, improving and running skills and work. Each inst
 - **themed-rounds**: Runs N rounds of improvement on a whole piece of work, one theme per round.
 - **studio-cycle**: Runs any product, brand or document as a small design studio: brief, at most 3 changes, checks, independent review.
 
-skill-compass has a short list to fill in with your own skills. model-picker carries prices and model names with the date they were checked, so confirm them before you rely on them. skill-evolve follows the method of [NousResearch/hermes-agent-self-evolution](https://github.com/NousResearch/hermes-agent-self-evolution) and [GEPA](https://github.com/gepa-ai/gepa).
+skill-compass already knows when to use each skill in this repo, and has a short list to fill in with your own. model-picker carries prices and model names with the date they were checked, so confirm them before you rely on them. skill-evolve follows the method of [NousResearch/hermes-agent-self-evolution](https://github.com/NousResearch/hermes-agent-self-evolution) and [GEPA](https://github.com/gepa-ai/gepa).
 
 ## Install in Claude
 
@@ -43,7 +43,7 @@ To update: `/plugin marketplace update designwithhugo-skills`
 
 Habilidades para elegir, buscar, mejorar y coordinar otras habilidades y el trabajo:
 
-- **skill-compass**: elige las dos o tres habilidades instaladas que le sirven a una tarea, las ordena y revisa el resultado. Llena la lista de tus propias habilidades.
+- **skill-compass**: elige las dos o tres habilidades instaladas que le sirven a una tarea, las ordena y revisa el resultado. Ya conoce todas las de este repositorio; agrega las tuyas a su lista.
 - **skill-scout**: busca y revisa habilidades de fuera antes de instalarlas, y solo propone las que pasan la revisión.
 - **skill-evolve**: mejora una habilidad midiéndola: casos de prueba, un evaluador fijo, filtros y tu aprobación.
 - **model-picker**: recomienda qué modelo de Claude y qué nivel de esfuerzo le va a una tarea, y cómo gastar menos.
